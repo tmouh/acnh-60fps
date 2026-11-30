@@ -8867,4 +8867,29 @@
 01786638 5EF8FF17
 0178663C 0000F041
 
+// Sound and effect delays (GitHub issue #3): sounds and effects that start after a delay, such as the footsteps in a jingle, start at their normal moment
+@enabled
+03AE9FD8 68E5A752
+
+// Number roll clicks (GitHub issue #3): the clicks while Miles and Bells count up or down keep their normal spacing
+@enabled
+03024504 38040014
+030255E4 A8431DB8
+030255E8 08790F37
+030255EC D2030014
+03026534 706642B9
+03026538 880640B9
+0302653C 82010014
+03026B44 1002084B
+03026B48 716A42B9
+03026B4C CEE6FF17
+03020684 100ED11A
+03020688 71008052
+0302068C 56FEFF17
+0301FFE4 080AD11A
+0301FFE8 10C1111B
+0301FFEC 62F9FF17
+0301E574 70FA0235
+0301E578 E4170014
+
 @stop
